@@ -7,7 +7,7 @@ local L, W, S = ns.L, ns.W, ns.Scan
 local UI = {}
 ns.UI = UI
 
-local TAB_ID = "AuctionhouseBiSSearch"
+local TAB_ID = "AuctionHouseBiSSearch"
 local ROW_H = 20
 local MAX_ROWS = 30
 local GAIN_W = 76
@@ -382,7 +382,7 @@ function UI.Create()
     local LibAHTab = LibStub and LibStub("LibAHTab-1-0", true)
     if not (LibAHTab and _G.AuctionHouseFrame) then return end
 
-    frame = CreateFrame("Frame", "AuctionhouseBiSSearchFrame", AuctionHouseFrame, "BackdropTemplate")
+    frame = CreateFrame("Frame", "AuctionHouseBiSSearchFrame", AuctionHouseFrame, "BackdropTemplate")
     frame:SetPoint("TOPLEFT", AuctionHouseFrame, "TOPLEFT", 6, -26)
     frame:SetPoint("BOTTOMRIGHT", AuctionHouseFrame, "BOTTOMRIGHT", -6, 28)
     frame:SetFrameLevel(AuctionHouseFrame:GetFrameLevel() + 10)
@@ -418,6 +418,12 @@ function UI.Create()
         UI.Refresh()
     end)
     priceBox:SetPoint("LEFT", priceLabel, "RIGHT", 8, 0)
+
+    -- where the scores come from
+    local credit = W.Text(frame, "GameFontHighlightSmall", W.DIM)
+    credit:SetPoint("TOPRIGHT", -12, -42)
+    credit:SetText(string.format(L["Data and scores: %s"],
+        "|TInterface\\AddOns\\ForeverLevelingBiS\\Media\\Icon:14:14|t |cffffd100Forever Leveling BiS|r"))
 
     -- sidebar with the slots
     frame.side = CreateFrame("Frame", nil, frame)

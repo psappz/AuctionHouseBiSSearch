@@ -1,16 +1,16 @@
 ## Interface: 16001
-## Title: Auctionhouse BiS Search
+## Title: Auction House BiS Search
 ## Notes: Adds a BiS tab to the Auction House: gear upgrades on sale for your main and off specs, scored by Forever Leveling BiS.
 ## Notes-deDE: Fügt dem Auktionshaus einen BiS-Tab hinzu: Ausrüstungs-Upgrades im Angebot für Haupt- und Nebenspecs, bewertet von Forever Leveling BiS.
 ## Author: psappz
 ## Version: 1.0.0
-## IconTexture: Interface\AddOns\AuctionhouseBiSSearch\Media\Icon
+## IconTexture: Interface\AddOns\AuctionHouseBiSSearch\Media\Icon
 ## Category-enUS: Auctions
 ## Category-deDE: Auktionen
 ## RequiredDeps: ForeverLevelingBiS
 ## OptionalDeps: Auctionator
-## SavedVariables: AuctionhouseBiSSearchDB
-## SavedVariablesPerCharacter: AuctionhouseBiSSearchChar
+## SavedVariables: AuctionHouseBiSSearchDB
+## SavedVariablesPerCharacter: AuctionHouseBiSSearchChar
 
 Libs\LibStub\LibStub.lua
 Libs\LibAHTab\LibAHTab.lua
@@ -20,3 +20,4 @@ Core.lua
 Scan.lua
 Widgets.lua
 UI.lua
+IconPreview.lua

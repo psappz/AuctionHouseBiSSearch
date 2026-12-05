@@ -1,8 +1,8 @@
 local ADDON, ns = ...
 local L = ns.L
 
-ns.TITLE = "Auctionhouse BiS Search"
-ns.CALLER = "Auctionhouse BiS Search" -- (names Auctionator's temporary shopping list)
+ns.TITLE = "Auction House BiS Search"
+ns.CALLER = "Auction House BiS Search" -- (names Auctionator's temporary shopping list)
 
 -- Forever Leveling BiS's public API, version 4 or newer (spec lines), else nil.
 function ns.FLB()
@@ -49,11 +49,11 @@ events:RegisterEvent("REPLICATE_ITEM_LIST_UPDATE")
 events:SetScript("OnEvent", function(_, event, arg1)
     if event == "ADDON_LOADED" then
         if arg1 ~= ADDON then return end
-        AuctionhouseBiSSearchDB = AuctionhouseBiSSearchDB or {}
-        AuctionhouseBiSSearchChar = AuctionhouseBiSSearchChar or {}
-        Defaults(AuctionhouseBiSSearchChar, CHAR_DEFAULTS)
-        ns.db = AuctionhouseBiSSearchDB
-        ns.char = AuctionhouseBiSSearchChar
+        AuctionHouseBiSSearchDB = AuctionHouseBiSSearchDB or {}
+        AuctionHouseBiSSearchChar = AuctionHouseBiSSearchChar or {}
+        Defaults(AuctionHouseBiSSearchChar, CHAR_DEFAULTS)
+        ns.db = AuctionHouseBiSSearchDB
+        ns.char = AuctionHouseBiSSearchChar
         local api = ns.FLB()
         if api and api.OnChanged then
             api.OnChanged(function() if ns.Scan then ns.Scan.GearChanged() end end)
@@ -75,7 +75,11 @@ end)
 
 SLASH_AUCTIONHOUSEBISSEARCH1 = "/abs"
 SLASH_AUCTIONHOUSEBISSEARCH2 = "/ahbis"
-SlashCmdList.AUCTIONHOUSEBISSEARCH = function()
+SlashCmdList.AUCTIONHOUSEBISSEARCH = function(msg)
+    if msg and msg:lower():match("^%s*icons") and ns.ShowIcons then
+        ns.ShowIcons()
+        return
+    end
     if ns.ahOpen and ns.UI.Select then
         ns.UI.Select()
     else

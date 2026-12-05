@@ -11,4 +11,5 @@ First release.
 - Uses Forever's full Auction House scan (once every 15 minutes) and reuses a fresh scan from RXPGuides or Auctionator
 - Click a row to search it on Buy, Shift-click to link it
 - With Auctionator: send all shown items to its Shopping tab
+- Shows that the data and scores come from Forever Leveling BiS
 - English and German

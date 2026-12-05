@@ -6,6 +6,7 @@ ns.L = L
 
 if GetLocale() == "deDE" then
     L["Specs:"] = "Specs:"
+    L["Data and scores: %s"] = "Daten und Bewertung: %s"
     L["Only upgrades"] = "Nur Upgrades"
     L["Higher level (+3)"] = "Auch höhere Stufe (+3)"
     L["Max. price (gold)"] = "Max. Preis (Gold)"

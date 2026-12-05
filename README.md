@@ -1,4 +1,4 @@
-# Auctionhouse BiS Search (ABS)
+# Auction House BiS Search (ABS)
 
 WoW Forever addon (Interface 16001) that adds a **BiS** tab to the Auction House: every piece of gear on sale that is an upgrade for your main spec or one of your off specs, scored by [Forever Leveling BiS](https://www.curseforge.com/wow/addons/forever-leveling-bis).
 

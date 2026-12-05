@@ -1,8 +1,8 @@
-# Auctionhouse BiS Search (ABS)
+# Auction House BiS Search (ABS)
 
 **Which gear on the Auction House is an upgrade for you – for your main spec and your off specs at once?**
 
-Auctionhouse BiS Search adds a **BiS** tab to the Auction House. One click on **Scan** and you get every piece of gear on sale that improves your character, scored by **Forever Leveling BiS** – the same numbers you see in its item tooltips.
+Auction House BiS Search adds a **BiS** tab to the Auction House. One click on **Scan** and you get every piece of gear on sale that improves your character, scored by **Forever Leveling BiS** – the same numbers you see in its item tooltips.
 
 ## Features
 
@@ -32,4 +32,4 @@ Auctionhouse BiS Search adds a **BiS** tab to the Auction House. One click on **
 
 ## Feedback
 
-Found a bug or have an idea? Leave a comment or open an issue on [GitHub](https://github.com/psappz/AuctionhouseBiSSearch/issues).
+Found a bug or have an idea? Leave a comment or open an issue on [GitHub](https://github.com/psappz/AuctionHouseBiSSearch/issues).

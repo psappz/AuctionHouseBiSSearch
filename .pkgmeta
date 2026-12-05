@@ -1,4 +1,4 @@
-package-as: AuctionhouseBiSSearch
+package-as: AuctionHouseBiSSearch
 
 manual-changelog:
   filename: RELEASE_NOTES.md
