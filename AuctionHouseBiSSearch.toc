@@ -20,4 +20,3 @@ Core.lua
 Scan.lua
 Widgets.lua
 UI.lua
-IconPreview.lua

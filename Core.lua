@@ -75,11 +75,7 @@ end)
 
 SLASH_AUCTIONHOUSEBISSEARCH1 = "/abs"
 SLASH_AUCTIONHOUSEBISSEARCH2 = "/ahbis"
-SlashCmdList.AUCTIONHOUSEBISSEARCH = function(msg)
-    if msg and msg:lower():match("^%s*icons") and ns.ShowIcons then
-        ns.ShowIcons()
-        return
-    end
+SlashCmdList.AUCTIONHOUSEBISSEARCH = function()
     if ns.ahOpen and ns.UI.Select then
         ns.UI.Select()
     else
