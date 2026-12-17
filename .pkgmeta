@@ -5,6 +5,7 @@ manual-changelog:
   markup-type: markdown
 
 ignore:
+  - tools
   - README.md
   - CHANGELOG.md
   - .github
