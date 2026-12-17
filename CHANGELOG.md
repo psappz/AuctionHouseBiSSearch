@@ -1,9 +1,9 @@
 # Changelog
 
-## Next version (not released yet)
+## 1.0.1
 
 ### Fixed
-- WoW Forever: the addon now also ships a `AuctionHouseBiSSearch_Camelot.toc`. Some Forever clients only list addons that have one, so the addon could be missing from the in-game addon list.
+- WoW Forever: the addon now also ships an `AuctionHouseBiSSearch_Camelot.toc`. Some Forever clients only list addons that have one, so the addon could be missing from the in-game addon list.
 
 ## 1.0.0
 
